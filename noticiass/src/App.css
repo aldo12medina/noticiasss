@@ -1,0 +1,5 @@
+.app-header{background-color:#0078d7;color:white;padding:15px;text-align:center}
+.app-nav{background-color:#005fa3;padding:10px;text-align:center}
+.app-nav button{background:transparent;color:white;border:none;cursor:pointer;margin:0 12px;font-weight:bold;font-size:16px}
+.app-main{padding:30px;background-color:#e9ecef;min-height:60vh}
+.app-footer{text-align:center;background-color:#0078d7;color:white;padding:10px;margin-top:20px}
